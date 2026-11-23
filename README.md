@@ -24,6 +24,10 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 ### Continuous
 
++ [LightVAE: Towards Compact and Efficient Video Autoencoders](https://arxiv.org/pdf/2610.14726) (Oct 10, 2026. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.14726)
+  [![Star](https://img.shields.io/github/stars/ModelTC/LightVAE.svg?style=social&label=Star)](https://github.com/ModelTC/LightVAE)
+
 + [VideoTok4D: A 4D-Aware Video Tokenizer for Compact World Representation](https://arxiv.org/pdf/2609.12874) (Sep 11, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.12874)
 
@@ -39,6 +43,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [V-RAE: Rethinking Video Latent Spaces for Generation](https://arxiv.org/pdf/2608.13556) (Aug 13, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2608.13556)
+  [![Star](https://img.shields.io/github/stars/V-RAE/V-RAE.svg?style=social&label=Star)](https://github.com/V-RAE/V-RAE)
 
 + [KVAE: Family of Tokenizers for Multimodal Generative Models](https://arxiv.org/pdf/2608.05798) (Aug 6, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2608.05798)
@@ -72,6 +77,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [DecQ: Detail-Condensing Queries for Enhanced Reconstruction and Generation in Representation Autoencoders](https://arxiv.org/pdf/2605.22777) (May 21, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.22777)
+  [![Star](https://img.shields.io/github/stars/Tianhang-Wang/DecQ.svg?style=social&label=Star)](https://github.com/Tianhang-Wang/DecQ)
 
 + [Improved Baselines with Representation Autoencoders](https://arxiv.org/pdf/2605.18324) (May 18, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.18324)
@@ -96,9 +102,11 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [Latent-Compressed Variational Autoencoder for Video Diffusion Models](https://arxiv.org/pdf/2604.16479) (Apr 12, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2604.16479)
+  [![Star](https://img.shields.io/github/stars/1mather/LC-VAE-code.svg?style=social&label=Star)](https://github.com/1mather/LC-VAE-code)
 
 + [TC-AE: Unlocking Token Capacity for Deep Compression Autoencoders](https://arxiv.org/pdf/2604.07340) (Apr 8, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2604.07340)
+  [![Star](https://img.shields.io/github/stars/inclusionAI/TC-AE.svg?style=social&label=Star)](https://github.com/inclusionAI/TC-AE)
 
 + [RAE-AR: Taming Autoregressive Models with Representation Autoencoders](https://arxiv.org/pdf/2604.01545) (Apr 2, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2604.01545)
@@ -106,6 +114,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [MacTok: Robust Continuous Tokenization for Image Generation](https://arxiv.org/pdf/2603.29634) (Mar 31, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2603.29634)
+  [![Star](https://img.shields.io/github/stars/alienflm/MacTok.svg?style=social&label=Star)](https://github.com/alienflm/MacTok)
 
 + [End-to-End Training for Unified Tokenization and Latent Denoising](https://arxiv.org/pdf/2603.22283) (Mar 23, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2603.22283)
@@ -113,12 +122,15 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [DA-VAE: Plug-in Latent Compression for Diffusion via Detail Alignment](https://arxiv.org/pdf/2603.22125) (Mar 23, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2603.22125)
+  [![Star](https://img.shields.io/github/stars/caixin98/DA-VAE.svg?style=social&label=Star)](https://github.com/caixin98/DA-VAE)
 
 + [RPiAE: A Representation-Pivoted Autoencoder Enhancing Both Image Generation and Editing](https://arxiv.org/pdf/2603.19206) (Mar 19, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2603.19206)
+  [![Star](https://img.shields.io/github/stars/360CVGroup/RPiAE.svg?style=social&label=Star)](https://github.com/360CVGroup/RPiAE)
 
 + [HYDRA: Unifying Multi-modal Generation and Understanding via Representation-Harmonized Tokenization](https://arxiv.org/pdf/2603.15228) (Mar 16, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2603.15228)
+  [![Star](https://img.shields.io/github/stars/Tencent-Hunyuan/HYDRA.svg?style=social&label=Star)](https://github.com/Tencent-Hunyuan/HYDRA)
 
 + [Geometric Autoencoder for Diffusion Models](https://arxiv.org/pdf/2603.10365) (Mar 11, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2603.10365)
@@ -138,6 +150,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [Laminating Representation Autoencoders for Efficient Diffusion](https://arxiv.org/pdf/2602.04873) (Feb 4, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2602.04873)
+  [![Star](https://img.shields.io/github/stars/noctrog/flatdino.svg?style=social&label=Star)](https://github.com/noctrog/flatdino)
 
 + [Adaptive 1D Video Diffusion Autoencoder](https://arxiv.org/pdf/2602.04220) (Feb 4, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2602.04220)
@@ -158,6 +171,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [RecTok: Reconstruction Distillation along Rectified Flow](https://arxiv.org/pdf/2512.13421) (Dec 15, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2512.13421)
+  [![Star](https://img.shields.io/github/stars/Shi-qingyu/RecTok.svg?style=social&label=Star)](https://github.com/Shi-qingyu/RecTok)
 
 + [Autoregressive Video Autoencoder with Decoupled Temporal and Spatial Context](https://arxiv.org/pdf/2512.11293) (Dec 12, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2512.11293)
@@ -191,6 +205,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [UniFlow: A Unified Pixel Flow Tokenizer for Visual Understanding and Generation](https://arxiv.org/pdf/2510.10575) (Oct 12, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2510.10575)
+  [![Star](https://img.shields.io/github/stars/ZhengrongYue/UniFlow.svg?style=social&label=Star)](https://github.com/ZhengrongYue/UniFlow)
 
 + [Ming-UniVision: Joint Image Understanding and Generation with a Unified Continuous Tokenizer](https://arxiv.org/pdf/2510.06590) (Oct 8, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2510.06590)
@@ -198,6 +213,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [SSDD: Single-Step Diffusion Decoder for Efficient Image Tokenization](https://arxiv.org/pdf/2510.04961) (Oct 6, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2510.04961)
+  [![Star](https://img.shields.io/github/stars/facebookresearch/SSDD.svg?style=social&label=Star)](https://github.com/facebookresearch/SSDD)
 
 + [DC-VideoGen: Efficient Video Generation with Deep Compression Video Autoencoder](https://arxiv.org/pdf/2509.25182) (Sep 29, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2509.25182)
@@ -388,6 +404,10 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2411.17459)
   [![Star](https://img.shields.io/github/stars/PKU-YuanGroup/WF-VAE.svg?style=social&label=Star)](https://github.com/PKU-YuanGroup/WF-VAE)
 
++ [Efficient Long Video Tokenization via Coordinate-based Patch Reconstruction](https://arxiv.org/pdf/2411.14762) (Nov 22, 2024. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2411.14762)
+  [![Star](https://img.shields.io/github/stars/huiwon-jang/CoordTok.svg?style=social&label=Star)](https://github.com/huiwon-jang/CoordTok)
+
 + [REDUCIO! Generating 1024 $\times$ 1024 Video within 16 Seconds using Extremely Compressed Motion Latents](https://arxiv.org/pdf/2411.13552) (Nov 20, 2024. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2411.13552)
   [![Star](https://img.shields.io/github/stars/microsoft/Reducio-VAE.svg?style=social&label=Star)](https://github.com/microsoft/Reducio-VAE)
@@ -488,6 +508,20 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 ### Discrete
 
++ [GenRA: Ultra-Low-Bitrate Generative Video Compression via Representation Adaptation](https://arxiv.org/pdf/2611.08099) (Nov 5, 2026. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.08099)
+
++ [MoETok: Sparse Expert Routing for 1D Visual Tokenizers](https://arxiv.org/pdf/2610.41992) (Oct 30, 2026. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.41992)
+
++ [MixTok: Adaptive Visual Tokenization with Global 1D Tokens and Sparse 2D Refinement](https://arxiv.org/pdf/2610.13181) (Oct 9, 2026. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.13181)
+  [![Star](https://img.shields.io/github/stars/LCGLiChenge/MixTok.svg?style=social&label=Star)](https://github.com/LCGLiChenge/MixTok)
+
++ [SemanTok: Predictable Semantic Tokens for Efficient Autoregressive Video Generation](https://arxiv.org/pdf/2610.00686) (Sep 30, 2026. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.00686)
+  [![Star](https://img.shields.io/github/stars/Stability-AI/SemanTok.svg?style=social&label=Star)](https://github.com/Stability-AI/SemanTok)
+
 + [StableVQ: Practical Guidelines for Stable Vector-Quantized Tokenizer Training](https://arxiv.org/pdf/2609.26774) (Sep 22, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2609.26774)
 
@@ -538,6 +572,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [Continuous First, Discrete Later: VQ-VAEs Without Dimensional Collapse](https://arxiv.org/pdf/2605.06870) (May 7, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.06870)
+  [![Star](https://img.shields.io/github/stars/xyz-zy/vqvae_latent_span_collapse.svg?style=social&label=Star)](https://github.com/xyz-zy/vqvae_latent_span_collapse)
 
 + [End-to-End Autoregressive Image Generation with 1D Semantic Tokenizer](https://arxiv.org/pdf/2605.00503) (May 1, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.00503)
@@ -559,15 +594,19 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [EvoTok: A Unified Image Tokenizer via Residual Latent Evolution for Visual Understanding and Generation](https://arxiv.org/pdf/2603.12108) (Mar 12, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2603.12108)
+  [![Star](https://img.shields.io/github/stars/VisionXLab/EvoTok.svg?style=social&label=Star)](https://github.com/VisionXLab/EvoTok)
 
 + [Communication-Inspired Tokenization for Structured Image Representations](https://arxiv.org/pdf/2602.20731) (Feb 24, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2602.20731)
+  [![Star](https://img.shields.io/github/stars/Araachie/comit.svg?style=social&label=Star)](https://github.com/Araachie/comit)
 
 + [VP-VAE: Rethinking Vector Quantization via Adaptive Vector Perturbation](https://arxiv.org/pdf/2602.17133) (Feb 19, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2602.17133)
+  [![Star](https://img.shields.io/github/stars/zhai-lw/VP-VAE.svg?style=social&label=Star)](https://github.com/zhai-lw/VP-VAE)
 
 + [UniWeTok: An Unified Binary Tokenizer with Codebook Size $\mathit{2^{128}}$ for Unified Multimodal Large Language Model](https://arxiv.org/pdf/2602.14178) (Feb 15, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2602.14178)
+  [![Star](https://img.shields.io/github/stars/shallowdream204/BitDance.svg?style=social&label=Star)](https://github.com/shallowdream204/BitDance)
 
 + [BitDance: Scaling Autoregressive Generative Models with Binary Tokens](https://arxiv.org/pdf/2602.14041) (Feb 15, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2602.14041)
@@ -579,6 +618,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [PyraTok: Language-Aligned Pyramidal Tokenizer for Video Understanding and Generation](https://arxiv.org/pdf/2601.16210) (Jan 22, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2601.16210)
+  [![Star](https://img.shields.io/github/stars/PLAN-Lab/PyraTok.svg?style=social&label=Star)](https://github.com/PLAN-Lab/PyraTok)
 
 + [Soft Tail-dropping for Adaptive Visual Tokenization](https://arxiv.org/pdf/2601.14246) (Jan 20, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2601.14246)
@@ -602,6 +642,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [Spherical Leech Quantization for Visual Tokenization and Generation](https://arxiv.org/pdf/2512.14697) (Dec 16, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2512.14697)
+  [![Star](https://img.shields.io/github/stars/zhaoyue-zephyrus/npq-vit.svg?style=social&label=Star)](https://github.com/zhaoyue-zephyrus/npq-vit)
 
 + [Training-Free Vector Quantization via Gaussian VAEs](https://arxiv.org/pdf/2512.06609) (Dec 7, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2512.06609)
@@ -615,6 +656,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [VAEVQ: Enhancing Discrete Visual Tokenization through Variational Modeling](https://arxiv.org/pdf/2511.06863) (Nov 10, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2511.06863)
+  [![Star](https://img.shields.io/github/stars/script-Yang/VAEVQ.svg?style=social&label=Star)](https://github.com/script-Yang/VAEVQ)
 
 + [Emu3.5: Native Multimodal Models are World Learners](https://arxiv.org/pdf/2510.26583) (Oct 30, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2510.26583)
@@ -622,6 +664,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [Image Tokenizer Needs Post-Training](https://arxiv.org/pdf/2509.12474) (Sep 15, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2509.12474)
+  [![Star](https://img.shields.io/github/stars/qiuk2/RobusTok.svg?style=social&label=Star)](https://github.com/qiuk2/RobusTok)
 
 + [Scalable Training for Vector-Quantized Networks with 100% Codebook Utilization](https://arxiv.org/pdf/2509.10140) (Sep 12, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2509.10140)
@@ -712,6 +755,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [DualToken: Towards Unifying Visual Understanding and Generation with Dual Visual Vocabularies](https://arxiv.org/pdf/2503.14324) (Mar 18, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2503.14324)
+  [![Star](https://img.shields.io/github/stars/songweii/DualToken.svg?style=social&label=Star)](https://github.com/songweii/DualToken)
 
 + [Flow to the Mode: Mode-Seeking Diffusion Autoencoders for State-of-the-Art Image Tokenization](https://arxiv.org/pdf/2503.11056) (Mar 14, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2503.11056)
@@ -765,6 +809,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [SweetTok: Semantic-Aware Spatial-Temporal Tokenizer for Compact Video Discretization](https://arxiv.org/pdf/2412.10443) (Dec 11, 2024. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2412.10443)
+  [![Star](https://img.shields.io/github/stars/adxcreative/SweetTok.svg?style=social&label=Star)](https://github.com/adxcreative/SweetTok)
 
 + [ILLUME: Illuminating Your LLMs to See, Draw, and Self-Enhance](https://arxiv.org/pdf/2412.06673) (Dec 9, 2024. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2412.06673)
@@ -849,6 +894,10 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2406.06525)
   [![Star](https://img.shields.io/github/stars/FoundationVision/LlamaGen.svg?style=social&label=Star)](https://github.com/FoundationVision/LlamaGen)
 
++ [iVideoGPT: Interactive VideoGPTs are Scalable World Models](https://arxiv.org/pdf/2405.15223) (May 24, 2024. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2405.15223)
+  [![Star](https://img.shields.io/github/stars/thuml/iVideoGPT.svg?style=social&label=Star)](https://github.com/thuml/iVideoGPT)
+
 + [LG-VQ: Language-Guided Codebook Learning](https://arxiv.org/pdf/2405.14206) (May 23, 2024. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2405.14206)
   [![Star](https://img.shields.io/github/stars/GuotaoLiang/LG-VQ.svg?style=social&label=Star)](https://github.com/GuotaoLiang/LG-VQ-language-guided-codebook-learning)
@@ -863,6 +912,10 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [Genie: Generative Interactive Environments](https://arxiv.org/pdf/2402.15391) (Feb 23, 2024. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2402.15391)
+
++ [Video-LaVIT: Unified Video-Language Pre-training with Decoupled Visual-Motional Tokenization](https://arxiv.org/pdf/2402.03161) (Feb 5, 2024. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2402.03161)
+  [![Star](https://img.shields.io/github/stars/jy0205/LaVIT.svg?style=social&label=Star)](https://github.com/jy0205/LaVIT)
 
 + [HQ-VAE: Hierarchical Discrete Representation Learning with Variational Bayes](https://arxiv.org/pdf/2401.00365) (Dec 31, 2023. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2401.00365)
@@ -881,6 +934,10 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 + [Finite Scalar Quantization: VQ-VAE Made Simple](https://arxiv.org/pdf/2309.15505) (Sep 27, 2023. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2309.15505)
   [![Star](https://img.shields.io/github/stars/lucidrains/vector-quantize-pytorch.svg?style=social&label=Star)](https://github.com/lucidrains/vector-quantize-pytorch)
+
++ [Unified Language-Vision Pretraining in LLM with Dynamic Discrete Visual Tokenization](https://arxiv.org/pdf/2309.04669) (Sep 9, 2023. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2309.04669)
+  [![Star](https://img.shields.io/github/stars/jy0205/LaVIT.svg?style=social&label=Star)](https://github.com/jy0205/LaVIT)
 
 + [Online Clustered Codebook](https://arxiv.org/pdf/2307.15139) (Jul 27, 2023. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2307.15139)
@@ -1025,6 +1082,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [Vision Foundation Models as Generalist Tokenizers for Image Generation](https://arxiv.org/pdf/2605.18390) (May 18, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.18390)
+  [![Star](https://img.shields.io/github/stars/CVMI-Lab/VFMTok2.svg?style=social&label=Star)](https://github.com/CVMI-Lab/VFMTok2)
 
 + [WinTok: A Win-Win Hybrid Tokenizer via Decomposing Visual Understanding and Generation with Transferable Tokens](https://arxiv.org/pdf/2605.18115) (May 18, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2605.18115)
@@ -1032,9 +1090,11 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [CaTok: Taming Mean Flows for One-Dimensional Causal Image Tokenization](https://arxiv.org/pdf/2603.06449) (Mar 6, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2603.06449)
+  [![Star](https://img.shields.io/github/stars/ShareLab-SII/CaTok.svg?style=social&label=Star)](https://github.com/ShareLab-SII/CaTok)
 
 + [VQRAE: Representation Quantization Autoencoders for Multimodal Understanding, Generation and Reconstruction](https://arxiv.org/pdf/2511.23386) (Nov 28, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2511.23386)
+  [![Star](https://img.shields.io/github/stars/KlingAIResearch/VQRAE.svg?style=social&label=Star)](https://github.com/KlingAIResearch/VQRAE)
 
 + [DINO-Tok: Adapting DINO for Visual Tokenizers](https://arxiv.org/pdf/2511.20565) (Nov 25, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2511.20565)
@@ -1048,6 +1108,7 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
 
 + [AToken: A Unified Tokenizer for Vision](https://arxiv.org/pdf/2509.14476) (Sep 17, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2509.14476)
+  [![Star](https://img.shields.io/github/stars/apple-aiml-research/ml-atoken.svg?style=social&label=Star)](https://github.com/apple-aiml-research/ml-atoken)
 
 + [OneVAE: Joint Discrete and Continuous Optimization Helps Discrete Video VAE Train Better](https://arxiv.org/pdf/2508.09857) (Aug 13, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2508.09857)
