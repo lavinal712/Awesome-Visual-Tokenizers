@@ -715,6 +715,10 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2505.17011)
   [![Star](https://img.shields.io/github/stars/VisionXLab/AdapTok.svg?style=social&label=Star)](https://github.com/VisionXLab/AdapTok)
 
++ [VTBench: Evaluating Visual Tokenizers for Autoregressive Image Generation](https://arxiv.org/pdf/2505.13439) (May 19, 2025. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2505.13439)
+  [![Star](https://img.shields.io/github/stars/huawei-lin/VTBench.svg?style=social&label=Star)](https://github.com/huawei-lin/VTBench)
+
 + [End-to-End Vision Tokenizer Tuning](https://arxiv.org/pdf/2505.10562) (May 15, 2025. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2505.10562)
 
