@@ -537,6 +537,10 @@ If you have any suggestions (missing papers, new papers, or typos), please feel 
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2607.19575)
   [![Star](https://img.shields.io/github/stars/VQ-Research/VQ-Transplant.svg?style=social&label=Star)](https://github.com/VQ-Research/VQ-Transplant)
 
++ [Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework](https://arxiv.org/pdf/2607.15933) (Jul 17, 2026. arXiv)
+  [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2607.15933)
+  [![Star](https://img.shields.io/github/stars/VQ-Research/Wasserstein-VQ.svg?style=social&label=Star)](https://github.com/VQ-Research/Wasserstein-VQ)
+
 + [GEAR: Guided End-to-End AutoRegression for Image Synthesis](https://arxiv.org/pdf/2606.32039) (Jun 30, 2026. arXiv)
   [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2606.32039)
   [![Star](https://img.shields.io/github/stars/Tencent-Hunyuan/GEAR.svg?style=social&label=Star)](https://github.com/Tencent-Hunyuan/GEAR)
